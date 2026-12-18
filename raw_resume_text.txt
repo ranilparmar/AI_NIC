@@ -1,0 +1,9 @@
+raw_resume_text = """
+Anil Parmar is a District Informatics Officer living in Sehore, Madhya Pradesh.
+He works at the National Informatics Centre (NIC) District Centre in Sehore, where he administers government portals and leads district-level e-Governance operations.
+His responsibilities include coordinating e-Office onboarding, e-Uparjan procurement portal administration, CEMS election database updates, iGOT Karmayogi onboarding, SPARROW implementation, and managing district video conferencing infrastructure.
+In 2026, he led the end-to-end execution of the Census 2026 house listing mobile application in Sehore district, creating 3,764 user accounts and delivering 3-day training programs across 20 rural and urban locations.
+He also completed the Rashtriya Karmayogi – Large Scale Jan Seva Program (RK-LSJSP) in Bhopal, the CVC online e-Integrity Pledge certification, and represented Sehore district at a national workshop on IDRN and NDMIS in New Delhi.
+Anil builds full-stack web applications and is currently developing a modular hospital management web portal and a Record Room system using decoupled architectures behind an Nginx reverse proxy.
+He has expertise in Python, Django, Django REST Framework, FastAPI, SQLAlchemy, React, Vite, HTML, CSS, JavaScript, AJAX, Machine Learning, reinforcement learning concepts, and data visualization using pandas, matplotlib, and scikit-learn.
+"""

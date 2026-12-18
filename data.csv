@@ -1,0 +1,5 @@
+topic_id,category,details
+POL-01,Leave Rules,Regular NIC employees get 30 days of Earned Leave per year in two half-yearly credits of 15 days on January 1 and July 1.
+POL-02,District Office,District Informatics Officers (DIOs) should remain at district headquarters on working days unless on official tour or approved leave.
+POL-03,Data Security,Citizen records with Personally Identifiable Information (PII) must stay on approved domestic government cloud infrastructure with encryption.
+POL-04,Portal SLA,Critical citizen portal outages must be acknowledged within 15 minutes and escalated after 2 hours if unresolved.
